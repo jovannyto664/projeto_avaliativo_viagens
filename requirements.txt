@@ -1,0 +1,8 @@
+gdown>=6.1.0
+matplotlib>=3.10.0
+pandas>=2.2.3
+psycopg2-binary>=2.9.12
+SQLAlchemy>=2.0.0
+nbformat>=5.10.0
+ipykernel>=6.29.0
+jinja2>=3.1.0
